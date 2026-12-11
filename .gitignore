@@ -1,0 +1,26 @@
+# ---- Keil ???? ----
+*.o
+*.d
+*.crf
+*.axf
+*.map
+*.lst
+*.dep
+*.lnp
+*.sct
+*.bak
+*.iex
+*.hex
+*.bin
+*.elf
+*.htm
+*.uvguix.*
+*.scvd
+Objects/
+Listings/
+Output/
+DebugConfig/
+# ---- ??/??? ----
+.vs/
+Thumbs.db
+Desktop.ini
